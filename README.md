@@ -6,7 +6,7 @@ Corso quinquennale di matematica per il liceo scientifico con dispense, laborato
 
 Il percorso parte dal calcolo e dalla geometria euclidea del biennio. In terza le coordinate permettono di studiare rette e coniche, in quarta la trigonometria collega angoli e misure. In quinta si affrontano la geometria dello spazio e l’analisi matematica.
 
-[**Scarica la raccolta completa di Matematica (ZIP, 63 MB)**](https://github.com/marcocalo99/Matematica-Liceo-Scientifico-Studenti-Studenti/releases/download/v1.0/Matematica_Liceo_Scientifico_v1.0.zip)
+[**Scarica la raccolta completa di Matematica (ZIP, 63 MB)**](https://github.com/marcocalo99/Matematica-Liceo-Scientifico-Studenti/releases/download/v1.0/Matematica_Liceo_Scientifico_v1.0.zip)
 
 ## Download per classe
 
