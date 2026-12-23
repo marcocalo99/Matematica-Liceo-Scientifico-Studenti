@@ -1,0 +1,14 @@
+cff-version: 1.2.0
+message: "Per citare la raccolta didattica, usa la citazione consigliata."
+title: "Matematica per il liceo scientifico"
+authors:
+  - family-names: "Calò"
+    given-names: "Marco"
+repository-code: "https://github.com/marcocalo99/Matematica-Liceo-Scientifico-Studenti"
+preferred-citation:
+  type: generic
+  title: "Matematica per il liceo scientifico"
+  authors:
+    - family-names: "Calò"
+      given-names: "Marco"
+  url: "https://github.com/marcocalo99/Matematica-Liceo-Scientifico-Studenti"

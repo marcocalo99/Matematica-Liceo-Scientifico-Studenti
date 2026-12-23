@@ -1,0 +1,8 @@
+Copyright © Marco Calò
+
+I materiali didattici originali di Marco Calò sono distribuiti con licenza Creative Commons Attribuzione – Non commerciale – Non opere derivate 4.0 Internazionale (CC BY-NC-ND 4.0).
+
+https://creativecommons.org/licenses/by-nc-nd/4.0/legalcode.it
+
+La licenza riguarda i testi, le dispense, le schede di laboratorio, gli esercizi e le illustrazioni originali, anche nei sorgenti LaTeX. Sono esclusi il codice software e i materiali di terzi, per i quali restano valide le rispettive condizioni. Le guide riservate ai docenti sono escluse dalla distribuzione e dalla licenza.
+
