@@ -42,4 +42,4 @@ Se trovi un errore, un passaggio poco chiaro o vuoi suggerire un miglioramento, 
 
 Marco Calò, *Matematica per il liceo scientifico*. [Repository della raccolta](https://github.com/marcocalo99/Matematica-Liceo-Scientifico-Studenti).
 
-La preparazione dei materiali ha incluso l’uso di strumenti di intelligenza artificiale generativa.
+
